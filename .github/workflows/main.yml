@@ -1,1 +1,16 @@
-.github/workflows/main.yml
+name: CI
+
+on:
+  push:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: Test run
+        run: echo "Hello Aviral, workflow is working!"
